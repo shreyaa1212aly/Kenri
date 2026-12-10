@@ -20,6 +20,7 @@ export interface LiveProgram {
   description: string;
   source: string;
   published_at: string;
+  live_version?: number;
   questions_spec?: Record<string, { label: string; hint?: string; min?: number; max?: number }>;
   rulepack_spec?: Record<string, unknown>;
 }
